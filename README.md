@@ -51,13 +51,14 @@ A CRM application for managing sales leads, tracking pipeline stages, assigning 
 
 - 🚀 [Live application](https://anvaya-crm.vercel.app)
 - 💻 [Frontend repository](https://github.com/majumder850/anvaya-crm)
-- ⚙️ [Backend repository](https://github.com/majumder850/anvaya-crm-backend)
+- ⚙️ [Backend repository](https://github.com/majumder850/anvaya-crm-phase-2)
 
 ### E-commerce Project
 
 A React-based e-commerce project.
 
-- 💻 [View repository](https://github.com/majumder850/E-commerce-Project)
+- 💻 [Frontend repository](https://github.com/majumder850/E-commerce-Project)
+- ⚙️ [Backend repository](https://github.com/majumder850/e-commerce-back-end)
 
 ---
 
